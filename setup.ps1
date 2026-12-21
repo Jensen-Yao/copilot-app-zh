@@ -365,6 +365,11 @@ function Invoke-Install([bool]$RepairOnly = $false) {
     if (-not $RepairOnly -or -not (Test-Path -LiteralPath $Script:InstalledExe)) {
         Copy-Item -LiteralPath $Script:SourceExe -Destination $Script:InstalledExe -Force
     }
+    # 外挂字典：存在即落盘，之后改词条只需替换此文件并重启应用
+    $sourceDictionary = Join-Path $Script:DistDir 'zh-CN.js'
+    if (Test-Path -LiteralPath $sourceDictionary) {
+        Copy-Item -LiteralPath $sourceDictionary -Destination (Join-Path $Script:InstallDir 'zh-CN.js') -Force
+    }
     @{ appPath = $copilotPath; language = 'zh-CN'; captureUntranslated = $true; auditIntervalSeconds = 8 } | ConvertTo-Json | Set-Content -LiteralPath $Script:InstalledConfig -Encoding UTF8
     Install-AuditFiles
     $replacements = @(Configure-Shortcuts -CopilotPath $copilotPath -CreateDesktop $desktop -CreateStartMenu $start -ReplaceOriginal $replace -KeepOriginal $keepOriginal -CreateAudit $audit -ExistingState $existingState)

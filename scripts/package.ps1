@@ -31,6 +31,8 @@ foreach ($name in @('setup.ps1', 'README.md', 'LICENSE', 'NOTICE.md', 'SECURITY.
 }
 Copy-Item -LiteralPath $exe -Destination (Join-Path $stage 'dist\GitHubCopilotChinese.exe') -Force
 Copy-Item -LiteralPath (Join-Path $root 'src\GitHubCopilotChinese\config.json') -Destination (Join-Path $stage 'dist\config.json') -Force
+# 外挂字典一并分发：安装后可直接热换 exe 旁的 zh-CN.js，无需重新编译
+Copy-Item -LiteralPath (Join-Path $root 'src\GitHubCopilotChinese\inject\zh-CN.js') -Destination (Join-Path $stage 'dist\zh-CN.js') -Force
 foreach ($name in @('audit-ui.mjs', 'run-audit.ps1')) {
     Copy-Item -LiteralPath (Join-Path $root "scripts\$name") -Destination (Join-Path $stage "scripts\$name") -Force
 }

@@ -5,10 +5,10 @@
 **GitHub Copilot 桌面应用（Windows）的运行时简体中文汉化 —— 零侵入 · 全量覆盖 v1.3.0 · 热换字典**
 
 [![License: PolyForm NC](https://img.shields.io/badge/License-PolyForm--Noncommercial--1.0.0-6A5ACD.svg)](LICENSE)
-[![Copilot App](https://img.shields.io/badge/适配%20Copilot%20App-1.3.0-D97757.svg)](#支持范围)
-[![Dictionary](https://img.shields.io/badge/字典-1700%2B%20词条-2D7D9A.svg)](#字典是怎么来的)
+[![Copilot App](https://img.shields.io/badge/适配%20Copilot%20App-1.8.0-D97757.svg)](#支持范围)
+[![Dictionary](https://img.shields.io/badge/字典-1900%2B%20词条-2D7D9A.svg)](#字典是怎么来的)
 [![Platform](https://img.shields.io/badge/平台-Windows%20x64-0078D4.svg)](#安装)
-[![Fork](https://img.shields.io/badge/fork%20of-khiqwq%2Fgithub--copilot--app--chinese-8B8B8B.svg)](https://github.com/khiqwq/github-copilot-app-chinese)
+[![Fork](https://img.shields.io/badge/fork%20of-Jensen--Yao%2Fcopilot--app--zh-8B8B8B.svg)](https://github.com/Jensen-Yao/copilot-app-zh)
 
 [主页](https://jensen-yao.github.io/copilot-app-zh/) · [安装](#安装) · [字典工作流](#字典工作流循环补全) · [构建](#构建)
 
@@ -17,6 +17,25 @@
 ---
 
 > ⚠️ 非官方工具，与 GitHub, Inc. 无关联。仅限**非商业用途**（继承上游 [PolyForm Noncommercial 1.0.0](LICENSE) 许可）。
+
+## 本仓库（9a557 维护）的增量：适配 Copilot App 1.8.0
+
+在 [Jensen-Yao/copilot-app-zh](https://github.com/Jensen-Yao/copilot-app-zh) v1.3.0（适配 App 1.3.0）基础上，针对 **Copilot App 1.8.0** 逐页补全：
+
+| | Jensen-Yao v1.3.0 | 本仓库 v1.3.1 |
+|---|---|---|
+| 适配 Copilot App | 1.3.0 | **1.8.0** |
+| 字典规模 | 1700+ 词条 | **1900+ 词条** |
+| 动态句式动词表 | 基础动作 | 扩充 39 个动词前缀（manage / change / reset / run / enable / preview / sign in to …），修复「无法manage plugins」这类中英混排 |
+| 弯引号文案 | 漏翻 | 补 U+2019 变体（`Editor’s picks`、`Couldn’t check your organization’s MCP server policy…`） |
+| 页面级验收 | — | 首页 / 设置 / 自定义三页 `clearReport() + rescan()` 校验 **0 条未翻译** |
+
+设置页与自定义页实测效果：
+
+![设置页](docs/screenshots/settings-1.8.0.png)
+![自定义页](docs/screenshots/customize-1.8.0.png)
+
+原则不变：**只翻界面**，聊天回复、代码块与应用市场第三方条目的名称/描述保持原文。
 
 ## 这个 Fork 增强了什么
 
@@ -100,8 +119,9 @@ node --check 校验 → 拷到 %LOCALAPPDATA%\GitHubCopilotChinese\zh-CN.js
 
 ## 支持范围
 
-- **Copilot App 1.3.0**（2026-11）— 字典逐条核对
-- 更早版本可用，新版本文案可能漏翻（跑一遍字典工作流即可补全）
+- **Copilot App 1.8.0**（2026-12）— 字典逐条核对，三页 rescan 0 漏翻
+- **Copilot App 1.3.0**（2026-11）— 上游基线
+- 更早/更新版本可用，新版本文案可能漏翻（跑一遍字典工作流即可补全）
 - 聊天消息 / 代码块 / Markdown 内容**有意不翻译**（保留 Agent 输出原样）
 
 ## 构建

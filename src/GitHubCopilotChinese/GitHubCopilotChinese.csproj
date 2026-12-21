@@ -6,7 +6,7 @@
     <Nullable>enable</Nullable>
     <AssemblyName>GitHubCopilotChinese</AssemblyName>
     <RootNamespace>GitHubCopilotChinese</RootNamespace>
-    <Version>1.3.0</Version>
+    <Version>1.3.2</Version>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <PackageLicenseExpression>PolyForm-Noncommercial-1.0.0</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/Jensen-Yao/copilot-app-zh</RepositoryUrl>

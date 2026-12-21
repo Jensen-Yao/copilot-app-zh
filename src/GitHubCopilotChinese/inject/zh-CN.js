@@ -42,6 +42,103 @@
     "Choose when new local sessions ask before running tools. Use ":"选择新的本地会话在运行工具前何时询问。使用 "," for a session-specific override.":" 可为单个会话覆盖此设置。","Prefix added to generated branch names. Use ":"添加到生成分支名称前的前缀。使用 "," for your GitHub login.":" 代表你的 GitHub 登录名。"
   })) zh.set(key, value);
 
+  // 本机补充词条：适配 Copilot App 1.8.0 新增文案（2026-12-21）
+  for (const [key, value] of Object.entries({
+    "More":"更多","Computer":"计算机","No models available":"暂无可用模型","Make Copilot yours":"打造你的 Copilot","Not now":"暂不","View details":"查看详情","Computer use":"计算机操作","Hide":"隐藏","Show":"显示","Loading":"加载中","New":"新建","Remove":"移除","Add":"添加","Select":"选择","Selected":"已选择","Refresh":"刷新","Update":"更新","Download":"下载","Upload":"上传","Expand":"展开","Collapse":"折叠","Minimize":"最小化","Maximize":"最大化","Restore":"还原","Pin":"固定","Unpin":"取消固定","Rename":"重命名","Duplicate":"复制副本","Move to":"移动到","Select all":"全选","Deselect all":"取消全选","Clear":"清除","Reset":"重置","Apply":"应用","Finish":"完成","Start":"开始","Stop":"停止","Pause":"暂停","Resume":"继续","Run":"运行","Rerun":"重新运行","Retry":"重试","Skip":"跳过","Later":"稍后","Maybe later":"稍后再说","Welcome":"欢迎","Welcome back":"欢迎回来","Get started":"开始使用","Learn more about":"了解有关","About":"关于","Help":"帮助","Feedback":"反馈","Support":"支持","Documentation":"文档","Release notes":"发行说明","What's new":"新增功能","Version":"版本","Language":"语言","Theme":"主题","Account":"账户","Profile":"个人资料","Notifications":"通知","Privacy":"隐私","Security":"安全","Advanced":"高级","General":"常规","Appearance":"外观","Behavior":"行为","Shortcuts":"快捷键","Permissions":"权限","Extensions":"扩展","Marketplace":"应用市场","Models":"模型","Model":"模型","Agent":"代理","Agents":"代理","Tools":"工具","Tool":"工具","Skills":"技能","Plugins":"插件","MCP":"MCP","Context":"上下文","Tokens":"令牌","Usage":"用量","Limits":"限制","Plan":"套餐","Billing":"计费","Subscription":"订阅","Free":"免费","Pro":"专业版","Business":"商业版","Enterprise":"企业版",
+    "plugins":"插件","skills":"技能","servers":"服务器","sessions":"会话","models":"模型","files":"文件","folders":"文件夹","repositories":"仓库","repos":"仓库","issues":"议题","pull requests":"拉取请求","terminals":"终端","accounts":"账户","settings":"设置","notifications":"通知","sounds":"声音","updates":"更新","palettes":"调色板","screenshots":"截图","images":"图像","worktrees":"工作树","automations":"自动化","instructions":"指令","devices":"设备","extensions":"扩展","workflows":"工作流","widgets":"小组件","charts":"图表","themes":"主题","accounts and settings":"账户与设置"
+  })) zh.set(key, value);
+
+  // 本机补充 2：设置页与通知文案（Copilot App 1.8.0，2026-12-21）
+  for (const [key, value] of Object.entries({
+    "Unable to manage plugins":"无法管理插件","Failed to manage plugins":"无法管理插件","Unable to load plugins":"无法加载插件",
+    "The selected account does not currently have Copilot access. Open Settings > Accounts and choose an account with access, or set up Copilot access for this account.":"所选账户当前没有 Copilot 访问权限。请打开“设置 > 账户”，选择一个有访问权限的账户，或为该账户开通 Copilot 访问权限。",
+    "Usage and plan data require GitHub Copilot access. Subscribe to Copilot or connect a model provider to continue with your own models.":"用量与套餐数据需要 GitHub Copilot 访问权限。请订阅 Copilot，或连接模型提供商以使用你自己的模型。",
+    "Copilot couldn't load file-backed instructions.":"Copilot 无法加载基于文件的指令。","Couldn’t load always-allowed plugin extensions.":"无法加载始终允许的插件扩展。",
+    "7 days":"7 天","Adjust colors for color blindness.":"为色觉障碍用户调整配色。","Adjust how conversation content behaves with screen readers.":"调整对话内容在屏幕阅读器中的呈现方式。","Adjust zoom, contrast, cursor behavior, color distinctions, and motion.":"调整缩放、对比度、光标行为、颜色区分和动画效果。",
+    "Agent assessment":"代理评估","AI secret detection":"AI 密钥检测","Always":"始终","App instructions":"应用指令","Applies to newly generated and edited images.":"适用于新生成和编辑后的图像。",
+    "Append a short attribution line to the replies agent merge posts when it resolves review comments, noting they were made automatically by the GitHub Copilot app.":"当代理合并处理审查评论时，在其发布的回复后附加简短署名，说明该回复由 GitHub Copilot 应用自动生成。",
+    "Archive merged sessions":"归档已合并的会话","Archive sessions without confirmation":"归档会话时不确认","Assisted approval instructions":"辅助批准指令","Assisted approvals by default":"默认使用辅助批准",
+    "Automatically add sessions updated within this window when an environment connects.":"环境连接时，自动加入此时间窗内更新过的会话。",
+    "Automatically archive and delete sessions linked to merged pull requests after they've been inactive. Deleting a session also deletes its workflow runs and can't be undone.":"已合并拉取请求关联的会话在不活跃后会自动归档并删除。删除会话也会删除其工作流运行记录，且无法撤销。",
+    "Azure DevOps integration":"Azure DevOps 集成","Capture screenshot":"截取屏幕截图",
+    "Choose when new local sessions ask before running tools. Once a session has started,":"选择新的本地会话在运行工具前何时询问。会话开始后，",
+    "Choose whether new sessions use the latest model selected in any session or a preferred model. An organization default can override this setting for Copilot models.":"选择新会话使用任一会话中最近选择的模型，还是指定的首选模型。组织默认设置可覆盖此 Copilot 模型设置。",
+    "Choose whether switches show On/Off labels, I/O symbols and whether charts use texture.":"选择开关是否显示开/关文字、I/O 符号，以及图表是否使用纹理。",
+    "Close terminals without confirmation":"关闭终端时不确认","Code search announcements":"代码搜索播报","Color filters":"颜色滤镜","Commit attribution":"提交署名","Compacting the conversation announcements":"压缩对话播报","Companion device integration":"伴侣设备集成",
+    "Configure":"配置","Configure additional options in":"更多选项可在以下位置配置：","Configure color filters":"配置颜色滤镜",
+    "Connect supported companion devices to navigate sessions, use voice input, and control integrations.":"连接支持的伴侣设备，用于浏览会话、语音输入和控制集成。",
+    "Connect to Azure DevOps repositories, make code changes, and view, create, and manage pull requests.":"连接 Azure DevOps 仓库、修改代码，以及查看、创建和管理拉取请求。",
+    "Connected accounts":"已连接的账户","Control local sessions from another device.":"从其他设备控制本地会话。","Control which notifications appear and how long they are displayed.":"控制显示哪些通知以及显示时长。","Conversation transcript":"对话记录",
+    "Create dashboards with configurable widgets for issues, pull requests, repository activity, and automations. Arrange and resize widgets in columns, and refine supported filters with Copilot.":"为议题、拉取请求、仓库活动和自动化创建带可配置小组件的仪表板。按列排列并调整小组件大小，还能让 Copilot 帮你完善筛选条件。",
+    "Creating files announcements":"创建文件播报","Customize resources from GitHub":"从 GitHub 自定义资源","Customize the terminal's mode independently from the app.":"独立于应用自定义终端模式。",
+    "Cycle agent modes with":"循环切换代理模式的快捷键：","Cycle agent modes with Shift + Tab":"使用 Shift + Tab 循环切换代理模式",
+    "Decrease reasoning effort":"降低推理力度","Default model for new sessions":"新会话的默认模型","Delete archived sessions":"删除已归档的会话","Differentiate without color":"不依赖颜色也能区分",
+    "Discover WSL distributions and create sessions inside them.":"发现 WSL 发行版并在其中创建会话。","Display a tip about using F6 after multiple Tab key presses.":"连续多次按 Tab 后提示使用 F6。",
+    "Draw menus, popovers, dialogs, toasts and the composer with a thin solid edge and layered shadows. In GitHub Dark, also make them lighter than the page so they sit above it. GitHub Light, Dark and Dark dimmed only.":"为菜单、浮层、对话框、通知和输入框绘制细实线边框与分层阴影。在 GitHub 深色主题下，使其比页面更浅以形成层次。仅适用于 GitHub 浅色、深色及暗调主题。",
+    "Editable instructions stored by this app and added to new sessions.":"由本应用保存并加入新会话的可编辑指令。","Editing files announcements":"编辑文件播报",
+    "Enable MCP Tasks in local sessions. Turn off to test fallback tools.":"在本地会话中启用 MCP 任务。关闭后可测试回退工具。","Example:":"示例：","Experiments":"实验功能",
+    "File-backed instructions":"基于文件的指令","Generate and update agent assessments in pull request descriptions. Repositories can override this preference.":"在拉取请求描述中生成并更新代理评估。仓库可覆盖此偏好。",
+    "Global storage":"全局存储","global storage location":"全局存储位置","Go to pull request overview":"转到拉取请求概览","Go to review changes":"转到审查更改","Go to selection actions":"转到所选内容操作","Include a":"包含",
+    "Include sessions created by the Copilot CLI in the sidebar. Only sessions from repositories and folders you've added to the app appear. Choose how far back to surface them, or turn this off to hide CLI-created sessions entirely.":"在侧边栏中显示 Copilot CLI 创建的会话。仅显示已添加到应用的仓库和文件夹中的会话。可选择回溯多久，或关闭以完全隐藏 CLI 会话。",
+    "Increase reasoning effort":"提高推理力度",
+    "Let Auto route turns to supported on-device models. Takes effect for sessions you start after turning this on. Local models may not use the same safety filters as GitHub Copilot-provided models and may be more susceptible to malicious instructions, especially when actions are automatically approved.":"允许自动模式将对话轮次路由到支持的设备端模型。开启后对之后新建的会话生效。本地模型可能不使用与 GitHub Copilot 提供的模型相同的安全过滤，且更易受恶意指令影响，尤其是在自动批准操作时。",
+    "Let Copilot store and recall preferences and repository facts. Applies to new and resumed local sessions.":"允许 Copilot 存储并回忆偏好设置与仓库信息。适用于新建和恢复的本地会话。",
+    "Light or dark appearance.":"浅色或深色外观。","Live Markdown File Editor":"实时 Markdown 文件编辑器","Local model auto routing":"本地模型自动路由","Looking for instruction files.":"正在查找指令文件。","Looking for instruction files...":"正在查找指令文件…",
+    "Make Copilot yours":"打造你的 Copilot","Make links easier to distinguish from surrounding text.":"让链接更易与正文区分。","Maximize or restore panel":"最大化或还原面板","MCP Apps":"MCP 应用","MCP Tasks":"MCP 任务","Memory":"记忆","Minimal composer":"精简输入框",
+    "Move inactive sessions to archive after their pull request has been merged.":"拉取请求合并后，将不活跃的会话移至归档。","Never":"从不","Newer version":"较新版本","Next prompt":"下一个提示词","Next region":"下一个区域","No models available":"暂无可用模型","Not now":"暂不","Older version":"较旧版本",
+    "Open model and reasoning":"打开模型与推理设置","Open pull request review":"打开拉取请求审查",
+    "Open the full sessions table to browse, rename, archive, or delete sessions and free up disk space.":"打开完整会话列表以浏览、重命名、归档或删除会话，并释放磁盘空间。",
+    "Pele diagrams":"Pele 图表","Permanently delete archived sessions after this amount of time. This also deletes workflow runs.":"在此时间后永久删除已归档的会话，同时删除工作流运行记录。",
+    "Play sounds when a session needs attention and when you dictate.":"会话需要关注时以及语音听写时播放声音。",
+    "Plugin extensions you always allow. They load without asking in Interactive mode. Use the menu beside Revoke to allow an extension in assisted Autopilot. Revoke one to be asked again.":"始终允许的插件扩展。在交互模式下会直接加载而不再询问。可用“撤销”旁的菜单在辅助自动驾驶模式下允许某个扩展；撤销后会重新询问。",
+    "Preferences that apply to every session across all repositories. Copilot may also load instructions from files on this machine.":"应用于所有仓库中每个会话的偏好设置。Copilot 也可能从本机文件加载指令。",
+    "Previous prompt":"上一个提示词","Previous region":"上一个区域","Programmatic tool calling":"程序化工具调用","Quiet marketplace notifications":"静默应用市场通知","Quote reply":"引用回复",
+    "Reading files announcements":"读取文件播报","Reasoning announcements":"推理播报","Reduce motion":"减少动画","Remote session history":"远程会话历史","Remote session history, 7 days":"远程会话历史，7 天",
+    "Render Mermaid diagrams with Pele in chat and file previews.":"在聊天和文件预览中使用 Pele 渲染 Mermaid 图表。","Repositories use the default account unless changed in repository settings.":"除非在仓库设置中更改，否则仓库使用默认账户。",
+    "Retry responses without confirmation":"重试响应时不确认","Run or stop current session":"运行或停止当前会话",
+    "Run the purpose-built secret detection model in /security-review alongside the LLM review. Finds credentials without recognizable token formats, including passwords.":"在 /security-review 中与 LLM 审查并行运行专用密钥检测模型，可发现没有可识别令牌格式的凭据（包括密码）。",
+    "Running CLI commands announcements":"运行 CLI 命令播报","Save widget repositories":"保存小组件仓库","Search for, add and manage MCP servers, Skills and plugins from GitHub in Customize.":"在“自定义”中从 GitHub 搜索、添加和管理 MCP 服务器、技能与插件。",
+    "Session activity announcements":"会话活动播报","Session cleanup":"会话清理",
+    "Show interactive apps from connected MCP servers in conversations and the side panel.":"在对话和侧边面板中显示已连接 MCP 服务器的交互式应用。","Show marketplace catalog status in Customize instead of as notifications.":"在“自定义”中显示应用市场目录状态，而不以通知形式提示。",
+    "Show navigation hint":"显示导航提示","Show underlines":"显示下划线","Show usage popover":"显示用量浮层",
+    "Skip the confirmation dialog when archiving sessions.":"归档会话时跳过确认对话框。","Skip the confirmation dialog when closing terminals.":"关闭终端时跳过确认对话框。",
+    "Skip the confirmation dialog when editing a message rewinds the conversation, which can also restore workspace files.":"编辑消息导致对话回退（也可能还原工作区文件）时，跳过确认对话框。",
+    "Skip the confirmation dialog when retrying a response rewinds the conversation, which can also restore workspace files.":"重试响应导致对话回退（也可能还原工作区文件）时，跳过确认对话框。",
+    "Stabilize transcript for screen readers":"为屏幕阅读器稳定对话记录",
+    "Stop the app from renaming existing sessions when a pull request is created or its title changes. Titles supplied by remote hosts such as copilotd still apply.":"创建拉取请求或其标题变化时，阻止应用重命名已有会话。由 copilotd 等远程主机提供的标题仍然生效。",
+    "Store new worktrees under the":"将新工作树存储在","Strengthen text, borders, and controls.":"增强文字、边框和控件的对比。","Subscribe":"订阅","Switch to panel tab by number":"按编号切换面板标签",
+    "System follows your operating system. Always disables app animations and transitions. Never ignores the system reduced-motion preference.":"跟随系统设置。“始终”：禁用应用动画和过渡。“从不”：忽略系统的减少动画偏好。",
+    "Terminal appearance":"终端外观","Terminal font":"终端字体","Terminal WebGL rendering":"终端 WebGL 渲染","These files are discovered by the Copilot runtime and applied when enabled. Edit the source file to change them.":"这些文件由 Copilot 运行时发现并在启用时应用，修改内容请编辑源文件。",
+    "Toggle file tree":"切换文件树","Toggle panel":"切换面板","Tool calls announcements":"工具调用播报",
+    "Turn this on if your screen reader jumps to new content while a response streams. It keeps earlier messages stable and can use more memory in long conversations.":"如果屏幕阅读器在响应流式输出时跳到新内容，请开启此项。它会保持较早消息稳定，但长对话中会占用更多内存。",
+    "Use one windowed Live editor with preview-first loading for a responsive Markdown file editing experience. Reopen the file after changing this setting.":"使用单一窗口的实时编辑器并优先加载预览，获得流畅的 Markdown 文件编辑体验。更改此设置后请重新打开文件。",
+    "Use your graphics card to draw embedded terminals. Turn it off if you see display problems. Changes apply immediately.":"使用显卡渲染嵌入式终端。如出现显示问题请关闭，更改立即生效。",
+    "Visual refresh":"视觉刷新","WebView2 crash dump metadata":"WebView2 崩溃转储元数据",
+    "When the app's WebView2 browser or renderer process fails, look for the local crash dump WebView2 wrote and add its report ID and size to the crash report. The dump itself stays on this device and is never uploaded.":"当应用的 WebView2 浏览器或渲染进程失败时，查找 WebView2 写入的本地崩溃转储，并把其报告 ID 和大小加入崩溃报告。转储文件保留在本设备，永不上传。",
+    "Windows ML local models":"Windows ML 本地模型","Worktree location":"工作树位置","Worktree location, Global storage":"工作树位置、全局存储",
+    "Write in a one-line box with the session's settings in a row below it, and edit a sent prompt in place, where it was sent. Long prompts fold to their first lines.":"使用单行输入框，会话设置排列在下方一行，并可在发送位置原位编辑已发送的提示词。长提示词折叠显示前几行。",
+    "WSL hosts":"WSL 主机","sets a session-specific override. Managed settings can restrict modes or set a different starting mode without changing this saved preference.":"可为单个会话覆盖此设置。管理策略可在不更改此已保存偏好的情况下限制模式或设定不同的起始模式。",
+    "Changing models and agents announcements":"切换模型与代理时播报","CLI commands finish running announcements":"CLI 命令运行完成时播报",
+    "Copilot usage":"Copilot 用量","Copilot usage unavailable":"Copilot 用量不可用","Computer Use":"计算机操作","Computer use":"计算机操作","usage":"用量","Usage unavailable":"用量不可用",
+    "Copilot plan":"Copilot 套餐","Copilot subscription":"Copilot 订阅","quota":"配额","Premium requests":"高级请求",
+    "Browse":"浏览","Search MCP servers, plugins, skills and more...":"搜索 MCP 服务器、插件、技能等…","Search MCP servers, plugins, skills and more…":"搜索 MCP 服务器、插件、技能等…","All types":"全部类型",
+    "Couldn't check your organization's MCP server policy, so public registry servers are hidden.":"无法检查你所在组织的 MCP 服务器策略，因此公共注册表中的服务器已隐藏。",
+    "Some installation statuses are not available.":"部分安装状态暂不可用。","Editor's picks":"编辑精选","Standout ways to customize Copilot.":"自定义 Copilot 的优选方式。",
+    "Plan":"计划","Build":"构建","Review":"审查","Test":"测试","Ship":"发布","Monitor":"监控","Design":"设计","Knowledge":"知识","Data":"数据","Communication":"沟通","Skill":"技能","Plugin":"插件","Canvas":"画布","Status unavailable":"状态不可用",
+    "Design, critique, and polish product interfaces with expert guidance.":"在专家指导下设计、评审并打磨产品界面。",
+    "Find answers across Microsoft 365 emails, meetings, documents, and Teams messages.":"在 Microsoft 365 邮件、会议、文档和 Teams 消息中查找答案。",
+    "Review your session's changes for vulnerabilities and fix code scanning alerts":"审查会话中的改动是否存在漏洞，并修复代码扫描告警",
+    "Plan, deploy, troubleshoot, and manage Azure resources with skills and MCP tools.":"使用技能与 MCP 工具规划、部署、排查和管理 Azure 资源。",
+    "Pressure-test your product plan.":"压力测试你的产品方案。","Enable":"启用","Add":"添加","Installed":"已安装","Available":"可用","Not available":"不可用",
+    "Search servers, plugins, skills and more...":"搜索服务器、插件、技能等…","No results found":"未找到结果","Clear search":"清除搜索","Filters":"筛选","Sort by":"排序方式","Popular":"热门","Newest":"最新",
+    "Editor’s picks":"编辑精选","Editor's picks":"编辑精选",
+    "Couldn’t check your organization’s MCP server policy, so public registry servers are hidden.":"无法检查你所在组织的 MCP 服务器策略，因此公共注册表中的服务器已隐藏。",
+    "Couldn't check your organization's MCP server policy, so public registry servers are hidden.":"无法检查你所在组织的 MCP 服务器策略，因此公共注册表中的服务器已隐藏。",
+    "Plugin inventory":"插件清单","Skill inventory":"技能清单","Plugin inventory unavailable":"插件清单不可用",
+    "Couldn’t load":"无法加载","Couldn’t save":"无法保存","Couldn’t open":"无法打开","Couldn’t update":"无法更新","Couldn’t connect":"无法连接","Couldn’t start":"无法启动","Couldn’t stop":"无法停止",
+    "MCP server policy":"MCP 服务器策略","public registry servers":"公共注册表服务器","installation status":"安装状态"
+  })) zh.set(key, value);
+
   for (const [key, value] of Object.entries({
     "signature verification failed":"签名验证失败","could not be decoded":"无法解码","Unable to encode submission body":"无法编码提交内容","Invalid redirect location":"重定向位置无效","Failed to unpin removed chat session":"无法取消固定已移除的聊天会话","Failed to migrate optimistic chat artifacts":"无法迁移临时聊天产物","Failed to send response for session":"无法发送会话响应","Failed to list workspace file paths:":"无法列出工作区文件路径：","Failed to initialize app window activity":"无法初始化应用窗口活动状态","Failed to apply native zoom level":"无法应用系统缩放级别","Failed to queue repository creation.":"无法将仓库创建任务加入队列。","Failed to open folder picker:":"无法打开文件夹选择器：","Publishing timed out. The repository may have been created — check GitHub and try again.":"发布超时。仓库可能已经创建，请在 GitHub 上检查后重试。","Failed to queue publish operation.":"无法将发布操作加入队列。","time unavailable":"时间不可用","runtime error: failed to send message to the webview":"运行时错误：无法向 WebView 发送消息","Voice dictation needs a local transcription model. Download one in Settings · Voice dictation, then try again.":"语音听写需要本地转写模型。请在“设置 → 语音听写”中下载后重试。","Voice dictation types into whichever text box you've selected. Open a workspace or click in a text field, then try again.":"语音听写会输入到当前选中的文本框。请打开工作区或点击文本输入区域后重试。"
   })) zh.set(key, value);
@@ -246,7 +343,10 @@
       ['post ', '发布'], ['process ', '处理'], ['pull from ', '从以下位置拉取：'], ['push to ', '推送到'],
       ['register ', '注册'], ['remove ', '移除'], ['render ', '渲染'], ['restore ', '恢复'], ['reveal ', '显示'],
       ['save ', '保存'], ['search ', '搜索'], ['send ', '发送'], ['stage ', '暂存'], ['start ', '启动'],
-      ['submit ', '提交'], ['sync ', '同步'], ['toggle ', '切换'], ['update ', '更新'], ['upload ', '上传'], ['verify ', '验证'], ['write ', '写入']
+      ['submit ', '提交'], ['sync ', '同步'], ['toggle ', '切换'], ['update ', '更新'], ['upload ', '上传'], ['verify ', '验证'], ['write ', '写入'],
+      ['manage ', '管理'], ['change ', '更改'], ['reset ', '重置'], ['run ', '运行'], ['stop ', '停止'], ['enable ', '启用'], ['disable ', '禁用'],
+      ['sign in to ', '登录'], ['preview ', '预览'], ['move ', '移动'], ['rename ', '重命名'], ['filter ', '筛选'], ['select ', '选择'],
+      ['test ', '测试'], ['apply ', '应用'], ['read ', '读取'], ['scroll ', '滚动'], ['fetch ', '获取'], ['parse ', '解析']
     ];
     for (const [prefix, translated] of actions) {
       if (clean.toLowerCase().startsWith(prefix)) return translated + localizeFailureSubject(clean.slice(prefix.length));
